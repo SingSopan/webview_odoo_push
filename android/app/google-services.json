@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "521222395022",
+    "firebase_url": "https://odoo-fire-219d7-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "odoo-fire-219d7",
+    "storage_bucket": "odoo-fire-219d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:521222395022:android:fea89ec85c05361f05a5df",
+        "android_client_info": {
+          "package_name": "com.example.webview_odoo_push"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjuNglgK1m7NNyFIL0nAnZNVFUR0nyfa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
